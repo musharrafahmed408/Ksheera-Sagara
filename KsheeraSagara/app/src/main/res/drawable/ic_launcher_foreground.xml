@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Milk Drop -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,24 C50,24 38,40 38,50 C38,58 45,64 54,64 C63,64 70,58 70,50 C70,40 58,24 54,24 Z" />
+    <!-- Stylized Waves -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,70 Q39,65 54,70 T84,70 L84,80 Q69,85 54,80 T24,80 Z" />
+</vector>
